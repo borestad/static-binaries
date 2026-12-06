@@ -1,17 +1,17 @@
 {
   "assets": [
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-1.src.rpm",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-1.src.rpm",
       "content_type": "application/x-rpm",
-      "created_at": "2026-11-28T19:32:12Z",
-      "digest": "sha256:acfcf3756ec3814a79bd883b68741b1fad6321b66710d40bb2c20da75cc89a4e",
-      "id": 805742633,
+      "created_at": "2026-12-06T02:08:36Z",
+      "digest": "sha256:c76079174bef45364d245b8f6add5b60b7c00b0c2f7552ef7d7acac291072fee",
+      "id": 839102607,
       "label": "",
-      "name": "miller-6.23.1-1.src.rpm",
-      "node_id": "RA_kwDOAhYdrs4wBqgp",
-      "size": 3254471,
+      "name": "miller-6.24.0-1.src.rpm",
+      "node_id": "RA_kwDOAhYdrs4yA7CP",
+      "size": 3265719,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:32:12Z",
+      "updated_at": "2026-12-06T02:08:36Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/u/2008794?v=4",
         "events_url": "https://api.github.com/users/johnkerl/events{/privacy}",
@@ -33,20 +33,20 @@
         "url": "https://api.github.com/users/johnkerl",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805742633"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839102607"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-aix-ppc64.rpm",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-aix-ppc64.rpm",
       "content_type": "application/x-rpm",
-      "created_at": "2026-11-28T19:38:02Z",
-      "digest": "sha256:70e939c769ff0d8be47c99c9912e474d3b453f4f70c3e6dc94d741a2ecb6e3e2",
-      "id": 805760165,
+      "created_at": "2026-12-06T02:15:40Z",
+      "digest": "sha256:9ae7e7d647aca4ffc4ed7d6d63d4809dab345d043afcbabb84b62b834e2c45dd",
+      "id": 839121158,
       "label": "",
-      "name": "miller-6.23.1-aix-ppc64.rpm",
-      "node_id": "RA_kwDOAhYdrs4wBuyl",
-      "size": 6218273,
+      "name": "miller-6.24.0-aix-ppc64.rpm",
+      "node_id": "RA_kwDOAhYdrs4yA_kG",
+      "size": 6256776,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:02Z",
+      "updated_at": "2026-12-06T02:15:41Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -68,20 +68,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760165"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839121158"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-aix-ppc64.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-aix-ppc64.tar.gz",
       "content_type": "application/gzip",
-      "created_at": "2026-11-28T19:37:57Z",
-      "digest": "sha256:68250d55fdff3f7226daae65281401227a8a8e824a7c677df2a52323245d8531",
-      "id": 805759899,
+      "created_at": "2026-12-06T02:15:31Z",
+      "digest": "sha256:60fb760f644aedfc05b042ed434891d46974c191d6865f19330a1b152c24b36b",
+      "id": 839120656,
       "label": "",
-      "name": "miller-6.23.1-aix-ppc64.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wBuub",
-      "size": 6030587,
+      "name": "miller-6.24.0-aix-ppc64.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA_cQ",
+      "size": 6065219,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:37:58Z",
+      "updated_at": "2026-12-06T02:15:32Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -103,20 +103,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805759899"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120656"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-checksums.txt",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-checksums.txt",
       "content_type": "text/plain; charset=utf-8",
-      "created_at": "2026-11-28T19:38:04Z",
-      "digest": "sha256:e77ad4ff59b9a4a462f64909ea2d330c5fa1c043df32e1c9e2e8ccc73414031d",
-      "id": 805760301,
+      "created_at": "2026-12-06T02:15:41Z",
+      "digest": "sha256:71bd981dd3c5324d6f83f720cdbf22c2ec4765d7174dbddab583da37570a700d",
+      "id": 839121192,
       "label": "",
-      "name": "miller-6.23.1-checksums.txt",
-      "node_id": "RA_kwDOAhYdrs4wBu0t",
+      "name": "miller-6.24.0-checksums.txt",
+      "node_id": "RA_kwDOAhYdrs4yA_ko",
       "size": 3318,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:04Z",
+      "updated_at": "2026-12-06T02:15:41Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -138,20 +138,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760301"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839121192"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-darwin-amd64.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-darwin-amd64.tar.gz",
       "content_type": "application/gzip",
-      "created_at": "2026-11-28T19:37:59Z",
-      "digest": "sha256:5d015e4daa66f4a3a27b16001ddad62d603e2bdfff7163358ec311abd0659d86",
-      "id": 805760035,
+      "created_at": "2026-12-06T02:15:33Z",
+      "digest": "sha256:0dfb23bb7707761c0757a0bf8532a5c12ac7dc6d81892b6723b4ec56332cc2b9",
+      "id": 839120780,
       "label": "",
-      "name": "miller-6.23.1-darwin-amd64.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wBuwj",
-      "size": 6335334,
+      "name": "miller-6.24.0-darwin-amd64.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA_eM",
+      "size": 6372145,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:00Z",
+      "updated_at": "2026-12-06T02:15:33Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -173,20 +173,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760035"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120780"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-darwin-arm64.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-darwin-arm64.tar.gz",
       "content_type": "application/gzip",
-      "created_at": "2026-11-28T19:38:00Z",
-      "digest": "sha256:3f697632f484b775f184a825f31ace6b392d3fa4cc497d6b538ac758080fe4bc",
-      "id": 805760065,
+      "created_at": "2026-12-06T02:15:31Z",
+      "digest": "sha256:a7dcddfecd6bcc63524586794342f76c70f16988dab94c5d8ae50aafb5791a72",
+      "id": 839120667,
       "label": "",
-      "name": "miller-6.23.1-darwin-arm64.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wBuxB",
-      "size": 5734552,
+      "name": "miller-6.24.0-darwin-arm64.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA_cb",
+      "size": 5772442,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:00Z",
+      "updated_at": "2026-12-06T02:15:32Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -208,20 +208,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760065"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120667"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-freebsd-386.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-freebsd-386.tar.gz",
       "content_type": "application/gzip",
-      "created_at": "2026-11-28T19:37:56Z",
-      "digest": "sha256:258c005ba1890fa61af9d1af3006110ce4e82496884f03a82f2c6002da007289",
-      "id": 805759859,
+      "created_at": "2026-12-06T02:15:31Z",
+      "digest": "sha256:e00acadf1910c4deeb4003ef181d1bc2a95d0917488dd000a461de1b4ba2f2a6",
+      "id": 839120658,
       "label": "",
-      "name": "miller-6.23.1-freebsd-386.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wButz",
-      "size": 5798682,
+      "name": "miller-6.24.0-freebsd-386.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA_cS",
+      "size": 5841106,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:37:57Z",
+      "updated_at": "2026-12-06T02:15:32Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -243,20 +243,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805759859"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120658"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-freebsd-amd64.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-freebsd-amd64.tar.gz",
       "content_type": "application/gzip",
-      "created_at": "2026-11-28T19:37:56Z",
-      "digest": "sha256:8ee824e79d76b51a9c5179f3370232e1bb9404314515792c0540335ed440156a",
-      "id": 805759858,
+      "created_at": "2026-12-06T02:15:34Z",
+      "digest": "sha256:b9b8b335da9ef7dcb1a6ac46bc6f9f5739728d88e76bbe7f4316630b583c1131",
+      "id": 839120852,
       "label": "",
-      "name": "miller-6.23.1-freebsd-amd64.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wButy",
-      "size": 6204956,
+      "name": "miller-6.24.0-freebsd-amd64.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA_fU",
+      "size": 6237572,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:37:57Z",
+      "updated_at": "2026-12-06T02:15:34Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -278,20 +278,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805759858"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120852"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-freebsd-arm64.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-freebsd-arm64.tar.gz",
       "content_type": "application/gzip",
-      "created_at": "2026-11-28T19:37:58Z",
-      "digest": "sha256:c54aa8c74408a14015c215dd4d7d22911432ee642c8544d98e9519cea2af38dd",
-      "id": 805759985,
+      "created_at": "2026-12-06T02:15:35Z",
+      "digest": "sha256:d464729cae0bb9d09007646609b916c53ec6505099d5a261ce02475b0de4fb24",
+      "id": 839120922,
       "label": "",
-      "name": "miller-6.23.1-freebsd-arm64.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wBuvx",
-      "size": 5468020,
+      "name": "miller-6.24.0-freebsd-arm64.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA_ga",
+      "size": 5500452,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:37:59Z",
+      "updated_at": "2026-12-06T02:15:36Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -313,20 +313,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805759985"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120922"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-386.deb",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-386.deb",
       "content_type": "application/vnd.debian.binary-package",
-      "created_at": "2026-11-28T19:38:00Z",
-      "digest": "sha256:c019a3bd2b45459949907acb174131cfcb3d27415aaf7c339a556ad649af7323",
-      "id": 805760067,
+      "created_at": "2026-12-06T02:15:37Z",
+      "digest": "sha256:b899471a226cd452aed86c1fd84fcc8d2420544059c6c348428cf6cee95abd94",
+      "id": 839120994,
       "label": "",
-      "name": "miller-6.23.1-linux-386.deb",
-      "node_id": "RA_kwDOAhYdrs4wBuxD",
-      "size": 5832762,
+      "name": "miller-6.24.0-linux-386.deb",
+      "node_id": "RA_kwDOAhYdrs4yA_hi",
+      "size": 5861044,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:01Z",
+      "updated_at": "2026-12-06T02:15:37Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -348,20 +348,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760067"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120994"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-386.rpm",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-386.rpm",
       "content_type": "application/x-rpm",
-      "created_at": "2026-11-28T19:38:04Z",
-      "digest": "sha256:a499689a3937af07e58188de30f7dc5f9060e041b4fdca2ae2474b7f80bfa571",
-      "id": 805760288,
+      "created_at": "2026-12-06T02:15:39Z",
+      "digest": "sha256:a284a0fbe9f6f6bd43fcb845af5f6b1bd492e844d7f0b31039deb6876b5ca4c2",
+      "id": 839121097,
       "label": "",
-      "name": "miller-6.23.1-linux-386.rpm",
-      "node_id": "RA_kwDOAhYdrs4wBu0g",
-      "size": 5972075,
+      "name": "miller-6.24.0-linux-386.rpm",
+      "node_id": "RA_kwDOAhYdrs4yA_jJ",
+      "size": 6005627,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:04Z",
+      "updated_at": "2026-12-06T02:15:39Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -383,20 +383,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760288"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839121097"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-386.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-386.tar.gz",
       "content_type": "application/gzip",
-      "created_at": "2026-11-28T19:37:58Z",
-      "digest": "sha256:6860d18ccf0fb69c4899992ea7f574c5492fe5c04cd626f8f5d6627814f26ac7",
-      "id": 805759966,
+      "created_at": "2026-12-06T02:15:35Z",
+      "digest": "sha256:6449882dfc2f7dfc107ccdd0f364739024e00d2bf62baed8125ea9b14e78fef1",
+      "id": 839120889,
       "label": "",
-      "name": "miller-6.23.1-linux-386.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wBuve",
-      "size": 5842097,
+      "name": "miller-6.24.0-linux-386.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA_f5",
+      "size": 5873340,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:37:59Z",
+      "updated_at": "2026-12-06T02:15:35Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -418,20 +418,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805759966"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120889"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-amd64.deb",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-amd64.deb",
       "content_type": "application/vnd.debian.binary-package",
-      "created_at": "2026-11-28T19:38:02Z",
-      "digest": "sha256:aebad0395940675efec9c541b5c16d3f84a2f861e2cf0b6d9cfe8e7b5fe5eecf",
-      "id": 805760151,
+      "created_at": "2026-12-06T02:15:36Z",
+      "digest": "sha256:3d77a54e32f8933c59c86d6ce53c4edcfb17f4733755b96fa763ee075156f377",
+      "id": 839120945,
       "label": "",
-      "name": "miller-6.23.1-linux-amd64.deb",
-      "node_id": "RA_kwDOAhYdrs4wBuyX",
-      "size": 6230502,
+      "name": "miller-6.24.0-linux-amd64.deb",
+      "node_id": "RA_kwDOAhYdrs4yA_gx",
+      "size": 6257190,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:02Z",
+      "updated_at": "2026-12-06T02:15:38Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -453,20 +453,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760151"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120945"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-amd64.rpm",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-amd64.rpm",
       "content_type": "application/x-rpm",
-      "created_at": "2026-11-28T19:38:02Z",
-      "digest": "sha256:3acd42379962260c75622f584ee937c7963bc52f1b6f8173ee50ca40ae44f2a5",
-      "id": 805760168,
+      "created_at": "2026-12-06T02:15:40Z",
+      "digest": "sha256:748ba828e652c232d4a3128b3c42b78063171e44e1d05536cb424720d0d71a51",
+      "id": 839121175,
       "label": "",
-      "name": "miller-6.23.1-linux-amd64.rpm",
-      "node_id": "RA_kwDOAhYdrs4wBuyo",
-      "size": 6391421,
+      "name": "miller-6.24.0-linux-amd64.rpm",
+      "node_id": "RA_kwDOAhYdrs4yA_kX",
+      "size": 6426320,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:03Z",
+      "updated_at": "2026-12-06T02:15:41Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -488,20 +488,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760168"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839121175"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-amd64.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-amd64.tar.gz",
       "content_type": "application/gzip",
-      "created_at": "2026-11-28T19:37:57Z",
-      "digest": "sha256:498de90c308618aac0b4d5197c35c954f339e33d6cd574c945530a2c7054f027",
-      "id": 805759903,
+      "created_at": "2026-12-06T02:15:35Z",
+      "digest": "sha256:2077af0043ad9e65e9037a86d137779c6b48ee4e199810c7d58ddcf2068cb0d9",
+      "id": 839120891,
       "label": "",
-      "name": "miller-6.23.1-linux-amd64.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wBuuf",
-      "size": 6235776,
+      "name": "miller-6.24.0-linux-amd64.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA_f7",
+      "size": 6270782,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:37:58Z",
+      "updated_at": "2026-12-06T02:15:35Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -523,20 +523,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805759903"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120891"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-arm64.deb",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-arm64.deb",
       "content_type": "application/vnd.debian.binary-package",
-      "created_at": "2026-11-28T19:38:03Z",
-      "digest": "sha256:78791ab164a7fa66e6ce58e4c7bd5f4ddfca8ee8db258b82a70f104be346909f",
-      "id": 805760200,
+      "created_at": "2026-12-06T02:15:37Z",
+      "digest": "sha256:8129b50e0ec82be611571ff51d7f3daabe14521890eed2775f174710bb8416a3",
+      "id": 839121005,
       "label": "",
-      "name": "miller-6.23.1-linux-arm64.deb",
-      "node_id": "RA_kwDOAhYdrs4wBuzI",
-      "size": 5489090,
+      "name": "miller-6.24.0-linux-arm64.deb",
+      "node_id": "RA_kwDOAhYdrs4yA_ht",
+      "size": 5525832,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:03Z",
+      "updated_at": "2026-12-06T02:15:38Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -558,20 +558,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760200"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839121005"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-arm64.rpm",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-arm64.rpm",
       "content_type": "application/x-rpm",
-      "created_at": "2026-11-28T19:38:03Z",
-      "digest": "sha256:3ae71862f3fe682df67c0fdad308abe1a7fae583ace19268e5d9fe8c96a17bc5",
-      "id": 805760226,
+      "created_at": "2026-12-06T02:15:38Z",
+      "digest": "sha256:feffc6fe12bacc7c64198ab367ad0111be053105ad6b98ad3edf6c7eb4e82546",
+      "id": 839121082,
       "label": "",
-      "name": "miller-6.23.1-linux-arm64.rpm",
-      "node_id": "RA_kwDOAhYdrs4wBuzi",
-      "size": 5624021,
+      "name": "miller-6.24.0-linux-arm64.rpm",
+      "node_id": "RA_kwDOAhYdrs4yA_i6",
+      "size": 5662376,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:04Z",
+      "updated_at": "2026-12-06T02:15:39Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -593,20 +593,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760226"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839121082"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-arm64.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-arm64.tar.gz",
       "content_type": "application/gzip",
-      "created_at": "2026-11-28T19:37:57Z",
-      "digest": "sha256:c823b11f6aae03f986d3fc458f15945cd77c706c8e0a1c687b6ac376c05259d0",
-      "id": 805759910,
+      "created_at": "2026-12-06T02:15:31Z",
+      "digest": "sha256:dcceb5ed42e2f19b06886de4122636abe321f28ab01334e6d45675fee0def7f4",
+      "id": 839120666,
       "label": "",
-      "name": "miller-6.23.1-linux-arm64.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wBuum",
-      "size": 5501454,
+      "name": "miller-6.24.0-linux-arm64.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA_ca",
+      "size": 5537195,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:37:58Z",
+      "updated_at": "2026-12-06T02:15:32Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -628,20 +628,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805759910"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120666"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-armv6.deb",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-armv6.deb",
       "content_type": "application/vnd.debian.binary-package",
-      "created_at": "2026-11-28T19:38:01Z",
-      "digest": "sha256:dc33fc3f343b511dc4e869b5e032b9cc10d9d4f460e08f8cfc9fec745bb87576",
-      "id": 805760127,
+      "created_at": "2026-12-06T02:15:36Z",
+      "digest": "sha256:044c79024a8fa44f564dfdeb0c892940be4439c6b8986224d1514a8ce4c51405",
+      "id": 839120971,
       "label": "",
-      "name": "miller-6.23.1-linux-armv6.deb",
-      "node_id": "RA_kwDOAhYdrs4wBux_",
-      "size": 5916608,
+      "name": "miller-6.24.0-linux-armv6.deb",
+      "node_id": "RA_kwDOAhYdrs4yA_hL",
+      "size": 5955354,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:02Z",
+      "updated_at": "2026-12-06T02:15:37Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -663,20 +663,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760127"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120971"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-armv6.rpm",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-armv6.rpm",
       "content_type": "application/x-rpm",
-      "created_at": "2026-11-28T19:38:03Z",
-      "digest": "sha256:f55a0f99686dd1461cdc3c767091ed5e02565141fd5dae7d94074454ffcccc2b",
-      "id": 805760213,
+      "created_at": "2026-12-06T02:15:40Z",
+      "digest": "sha256:b9dd89c8a5dae2f990da4c48c1446f669fcc73e15a67f08cc1c9a5ea08509a1d",
+      "id": 839121136,
       "label": "",
-      "name": "miller-6.23.1-linux-armv6.rpm",
-      "node_id": "RA_kwDOAhYdrs4wBuzV",
-      "size": 6057988,
+      "name": "miller-6.24.0-linux-armv6.rpm",
+      "node_id": "RA_kwDOAhYdrs4yA_jw",
+      "size": 6087235,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:03Z",
+      "updated_at": "2026-12-06T02:15:40Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -698,20 +698,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760213"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839121136"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-armv6.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-armv6.tar.gz",
       "content_type": "application/gzip",
-      "created_at": "2026-11-28T19:37:59Z",
-      "digest": "sha256:8829b6b3ebb44badaf333ef6d9ea146d9d0b0d91777d241562b6726a4ed5c585",
-      "id": 805760032,
+      "created_at": "2026-12-06T02:15:33Z",
+      "digest": "sha256:c64a0651f6cc9048a08cd20b824494684310e1b5e15c8f8353e25b0f257df338",
+      "id": 839120830,
       "label": "",
-      "name": "miller-6.23.1-linux-armv6.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wBuwg",
-      "size": 5925970,
+      "name": "miller-6.24.0-linux-armv6.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA_e-",
+      "size": 5959461,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:00Z",
+      "updated_at": "2026-12-06T02:15:34Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -733,20 +733,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760032"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120830"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-armv7.deb",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-armv7.deb",
       "content_type": "application/vnd.debian.binary-package",
-      "created_at": "2026-11-28T19:38:01Z",
-      "digest": "sha256:681a6f475281294aa4d2a593df8078a7e548db1c05f622efa5886c046fd1dbb2",
-      "id": 805760118,
+      "created_at": "2026-12-06T02:15:36Z",
+      "digest": "sha256:4cea67e65a730ace955beb646c6d28d6eaa8b7797cec76594950fdc8a50f36b5",
+      "id": 839120953,
       "label": "",
-      "name": "miller-6.23.1-linux-armv7.deb",
-      "node_id": "RA_kwDOAhYdrs4wBux2",
-      "size": 5889626,
+      "name": "miller-6.24.0-linux-armv7.deb",
+      "node_id": "RA_kwDOAhYdrs4yA_g5",
+      "size": 5919340,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:02Z",
+      "updated_at": "2026-12-06T02:15:37Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -768,20 +768,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760118"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120953"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-armv7.rpm",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-armv7.rpm",
       "content_type": "application/x-rpm",
-      "created_at": "2026-11-28T19:38:02Z",
-      "digest": "sha256:d4434e6d6843088685b6e1ce4c8ba358fd08a6325b996876842a4473e3d75d54",
-      "id": 805760171,
+      "created_at": "2026-12-06T02:15:40Z",
+      "digest": "sha256:4f5f775eee626b3d96c86012c91edd98f5a583e12e13c626ce5ebe70f5fafd6d",
+      "id": 839121178,
       "label": "",
-      "name": "miller-6.23.1-linux-armv7.rpm",
-      "node_id": "RA_kwDOAhYdrs4wBuyr",
-      "size": 6026147,
+      "name": "miller-6.24.0-linux-armv7.rpm",
+      "node_id": "RA_kwDOAhYdrs4yA_ka",
+      "size": 6056164,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:03Z",
+      "updated_at": "2026-12-06T02:15:41Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -803,20 +803,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760171"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839121178"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-armv7.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-armv7.tar.gz",
       "content_type": "application/gzip",
-      "created_at": "2026-11-28T19:37:59Z",
-      "digest": "sha256:1a4e8ba310f7ab8ddc264ee935266eb305d0118c87a11e8391a7b6a9edbc6965",
-      "id": 805760028,
+      "created_at": "2026-12-06T02:15:34Z",
+      "digest": "sha256:2a52dd63685fbd10b158d161a5703f5a1597de3f52445fecb20f29b5a1945e58",
+      "id": 839120835,
       "label": "",
-      "name": "miller-6.23.1-linux-armv7.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wBuwc",
-      "size": 5901191,
+      "name": "miller-6.24.0-linux-armv7.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA_fD",
+      "size": 5928080,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:00Z",
+      "updated_at": "2026-12-06T02:15:34Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -838,20 +838,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760028"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120835"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-ppc64le.deb",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-ppc64le.deb",
       "content_type": "application/vnd.debian.binary-package",
-      "created_at": "2026-11-28T19:38:00Z",
-      "digest": "sha256:f97ec17e4b087c8f394e231123232b0315b1fa352184ec1a0f80619e33539420",
-      "id": 805760079,
+      "created_at": "2026-12-06T02:15:38Z",
+      "digest": "sha256:dd363f53401b0ef8aca794383d9aceedead46fde3ea28f19b7f9e7a30987c2bf",
+      "id": 839121083,
       "label": "",
-      "name": "miller-6.23.1-linux-ppc64le.deb",
-      "node_id": "RA_kwDOAhYdrs4wBuxP",
-      "size": 5506752,
+      "name": "miller-6.24.0-linux-ppc64le.deb",
+      "node_id": "RA_kwDOAhYdrs4yA_i7",
+      "size": 5538210,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:01Z",
+      "updated_at": "2026-12-06T02:15:39Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -873,20 +873,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760079"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839121083"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-ppc64le.rpm",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-ppc64le.rpm",
       "content_type": "application/x-rpm",
-      "created_at": "2026-11-28T19:38:03Z",
-      "digest": "sha256:2db651052b6849f12ab7e814062cb268b4bebee363c45bc92069aa116405a976",
-      "id": 805760234,
+      "created_at": "2026-12-06T02:15:39Z",
+      "digest": "sha256:ef2d202f71cb321b28cfab81cd5f0e1be7bc5ba29d831393a6906570e0b1975c",
+      "id": 839121117,
       "label": "",
-      "name": "miller-6.23.1-linux-ppc64le.rpm",
-      "node_id": "RA_kwDOAhYdrs4wBuzq",
-      "size": 5638234,
+      "name": "miller-6.24.0-linux-ppc64le.rpm",
+      "node_id": "RA_kwDOAhYdrs4yA_jd",
+      "size": 5671543,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:04Z",
+      "updated_at": "2026-12-06T02:15:40Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -908,20 +908,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760234"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839121117"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-ppc64le.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-ppc64le.tar.gz",
       "content_type": "application/gzip",
-      "created_at": "2026-11-28T19:37:57Z",
-      "digest": "sha256:a2841a9d90a7c2396182a8ab783e96a92c41e2caada5ba43d3161d678daae0b6",
-      "id": 805759914,
+      "created_at": "2026-12-06T02:15:36Z",
+      "digest": "sha256:4f4ec05efb1b1bb506000c98b8ae5ea08587515d34356efd03cbaf87c40e664f",
+      "id": 839120944,
       "label": "",
-      "name": "miller-6.23.1-linux-ppc64le.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wBuuq",
-      "size": 5512159,
+      "name": "miller-6.24.0-linux-ppc64le.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA_gw",
+      "size": 5549325,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:37:58Z",
+      "updated_at": "2026-12-06T02:15:36Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -943,20 +943,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805759914"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120944"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-riscv64.deb",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-riscv64.deb",
       "content_type": "application/vnd.debian.binary-package",
-      "created_at": "2026-11-28T19:38:01Z",
-      "digest": "sha256:4fc088e51ab2313948d8e56b7dfe22a62dcf752580fc75734747a2c0c5ce0ee4",
-      "id": 805760111,
+      "created_at": "2026-12-06T02:15:37Z",
+      "digest": "sha256:74b826e2e73fdfedbba925fd65b8cc7aa44694c0b568e951179df85843d6c2be",
+      "id": 839121022,
       "label": "",
-      "name": "miller-6.23.1-linux-riscv64.deb",
-      "node_id": "RA_kwDOAhYdrs4wBuxv",
-      "size": 5800406,
+      "name": "miller-6.24.0-linux-riscv64.deb",
+      "node_id": "RA_kwDOAhYdrs4yA_h-",
+      "size": 5836474,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:01Z",
+      "updated_at": "2026-12-06T02:15:38Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -978,20 +978,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760111"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839121022"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-riscv64.rpm",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-riscv64.rpm",
       "content_type": "application/x-rpm",
-      "created_at": "2026-11-28T19:38:01Z",
-      "digest": "sha256:ea57c8542b1f458334bf0eed65864a2f70299c4408b779ebe57ea6bbf23f2156",
-      "id": 805760132,
+      "created_at": "2026-12-06T02:15:39Z",
+      "digest": "sha256:e0dff6cb1214f89c71922fc3ffa1b94c20b11e505cd46b1561f5b123493e7938",
+      "id": 839121123,
       "label": "",
-      "name": "miller-6.23.1-linux-riscv64.rpm",
-      "node_id": "RA_kwDOAhYdrs4wBuyE",
-      "size": 5945001,
+      "name": "miller-6.24.0-linux-riscv64.rpm",
+      "node_id": "RA_kwDOAhYdrs4yA_jj",
+      "size": 5973858,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:02Z",
+      "updated_at": "2026-12-06T02:15:40Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -1013,20 +1013,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760132"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839121123"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-riscv64.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-riscv64.tar.gz",
       "content_type": "application/gzip",
-      "created_at": "2026-11-28T19:37:56Z",
-      "digest": "sha256:413104db6237038315bf94fd6e90e9de99bcbd2349385b116e1d8a728ca40143",
-      "id": 805759860,
+      "created_at": "2026-12-06T02:15:32Z",
+      "digest": "sha256:18338cf6dc294f11c019d1966110919f4644cb78fbc5de859def9b1fdc71764b",
+      "id": 839120760,
       "label": "",
-      "name": "miller-6.23.1-linux-riscv64.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wBut0",
-      "size": 5813119,
+      "name": "miller-6.24.0-linux-riscv64.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA_d4",
+      "size": 5843870,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:37:57Z",
+      "updated_at": "2026-12-06T02:15:33Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -1048,20 +1048,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805759860"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120760"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-s390x.deb",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-s390x.deb",
       "content_type": "application/vnd.debian.binary-package",
-      "created_at": "2026-11-28T19:38:00Z",
-      "digest": "sha256:55df50132efbdaa2dfa390a946dbec2e1138327fb96a330b8be7af9650597dee",
-      "id": 805760069,
+      "created_at": "2026-12-06T02:15:38Z",
+      "digest": "sha256:01af115a1872e51867ffc24099d641c8d43e4f9691e0ffe59ab6f801b6b041be",
+      "id": 839121066,
       "label": "",
-      "name": "miller-6.23.1-linux-s390x.deb",
-      "node_id": "RA_kwDOAhYdrs4wBuxF",
-      "size": 6001726,
+      "name": "miller-6.24.0-linux-s390x.deb",
+      "node_id": "RA_kwDOAhYdrs4yA_iq",
+      "size": 6032024,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:01Z",
+      "updated_at": "2026-12-06T02:15:39Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -1083,20 +1083,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760069"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839121066"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-s390x.rpm",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-s390x.rpm",
       "content_type": "application/x-rpm",
-      "created_at": "2026-11-28T19:38:03Z",
-      "digest": "sha256:b952061b6b53d79f77eacc78927bd200486363702e0dec5bebc6988cb6782085",
-      "id": 805760275,
+      "created_at": "2026-12-06T02:15:39Z",
+      "digest": "sha256:bd0c39a706c4802fe1623b76076d184ccb73bf9c102c5c589854b246370c7da9",
+      "id": 839121109,
       "label": "",
-      "name": "miller-6.23.1-linux-s390x.rpm",
-      "node_id": "RA_kwDOAhYdrs4wBu0T",
-      "size": 6219615,
+      "name": "miller-6.24.0-linux-s390x.rpm",
+      "node_id": "RA_kwDOAhYdrs4yA_jV",
+      "size": 6269783,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:04Z",
+      "updated_at": "2026-12-06T02:15:40Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -1118,20 +1118,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760275"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839121109"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-linux-s390x.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-linux-s390x.tar.gz",
       "content_type": "application/gzip",
-      "created_at": "2026-11-28T19:37:58Z",
-      "digest": "sha256:951ab93fe4e54a9e600b4765ac09b406cbe5807abb5e861b711f30eed1f4002c",
-      "id": 805759981,
+      "created_at": "2026-12-06T02:15:35Z",
+      "digest": "sha256:d03ba8036a212821e80d7186ba0023eea3cb29fdc46d40b07ff852dc893db61f",
+      "id": 839120904,
       "label": "",
-      "name": "miller-6.23.1-linux-s390x.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wBuvt",
-      "size": 6008926,
+      "name": "miller-6.24.0-linux-s390x.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA_gI",
+      "size": 6042002,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:37:59Z",
+      "updated_at": "2026-12-06T02:15:35Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -1153,20 +1153,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805759981"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120904"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-windows-386.zip",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-386.zip",
       "content_type": "application/zip",
-      "created_at": "2026-11-28T19:37:56Z",
-      "digest": "sha256:ad0842db3e23833eda0b4e1d571b5b723999fea4fcd45e2a3cb2db96f6c16353",
-      "id": 805759856,
+      "created_at": "2026-12-06T02:15:32Z",
+      "digest": "sha256:2fd4aef6c1c21f6e91633aedf4a969500b3da5438a84a08a2a7dde40ce982138",
+      "id": 839120756,
       "label": "",
-      "name": "miller-6.23.1-windows-386.zip",
-      "node_id": "RA_kwDOAhYdrs4wButw",
-      "size": 6135522,
+      "name": "miller-6.24.0-windows-386.zip",
+      "node_id": "RA_kwDOAhYdrs4yA_d0",
+      "size": 6175529,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:37:57Z",
+      "updated_at": "2026-12-06T02:15:33Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -1188,20 +1188,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805759856"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120756"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-windows-amd64.zip",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-amd64.zip",
       "content_type": "application/zip",
-      "created_at": "2026-11-28T19:37:58Z",
-      "digest": "sha256:260ce6677d62a4ebd527211b7279d020192cf9365deb33548e3d51c70066cf2d",
-      "id": 805759983,
+      "created_at": "2026-12-06T02:15:33Z",
+      "digest": "sha256:c3f4bfc178b0263dc4cdb4d7da1cf605a16e0ee29b4b0efbce4f459101e5d189",
+      "id": 839120777,
       "label": "",
-      "name": "miller-6.23.1-windows-amd64.zip",
-      "node_id": "RA_kwDOAhYdrs4wBuvv",
-      "size": 6396484,
+      "name": "miller-6.24.0-windows-amd64.zip",
+      "node_id": "RA_kwDOAhYdrs4yA_eJ",
+      "size": 6429768,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:37:59Z",
+      "updated_at": "2026-12-06T02:15:33Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -1223,20 +1223,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805759983"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120777"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1-windows-arm64.zip",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0-windows-arm64.zip",
       "content_type": "application/zip",
-      "created_at": "2026-11-28T19:37:59Z",
-      "digest": "sha256:1f24b2902c27c4e02173df868c0c547536b280fd52e7f6f9f56ce1c5c48dfb0e",
-      "id": 805760038,
+      "created_at": "2026-12-06T02:15:34Z",
+      "digest": "sha256:73b141883a936a9b8981e6c0fe5c7713c90bea343078968ca8d8af730897bcc2",
+      "id": 839120845,
       "label": "",
-      "name": "miller-6.23.1-windows-arm64.zip",
-      "node_id": "RA_kwDOAhYdrs4wBuwm",
-      "size": 5575457,
+      "name": "miller-6.24.0-windows-arm64.zip",
+      "node_id": "RA_kwDOAhYdrs4yA_fN",
+      "size": 5598159,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:38:00Z",
+      "updated_at": "2026-12-06T02:15:34Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
         "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
@@ -1258,20 +1258,20 @@
         "url": "https://api.github.com/users/github-actions%5Bbot%5D",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805760038"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839120845"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1.tar.gz",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0.tar.gz",
       "content_type": "application/x-gtar",
-      "created_at": "2026-11-28T19:32:10Z",
-      "digest": "sha256:2c0ff011198f5a5a18bfa5b12d0858116bf1d4c20c3c905a2b829f18d19c0989",
-      "id": 805742518,
+      "created_at": "2026-12-06T02:08:34Z",
+      "digest": "sha256:708dccaf6f4772f497888e2a1646fa337231aeaf0f922e6a5d7faf78bd504b60",
+      "id": 839102528,
       "label": "",
-      "name": "miller-6.23.1.tar.gz",
-      "node_id": "RA_kwDOAhYdrs4wBqe2",
-      "size": 3518578,
+      "name": "miller-6.24.0.tar.gz",
+      "node_id": "RA_kwDOAhYdrs4yA7BA",
+      "size": 3533961,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:32:10Z",
+      "updated_at": "2026-12-06T02:08:34Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/u/2008794?v=4",
         "events_url": "https://api.github.com/users/johnkerl/events{/privacy}",
@@ -1293,20 +1293,20 @@
         "url": "https://api.github.com/users/johnkerl",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805742518"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839102528"
     },
     {
-      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.23.1/miller-6.23.1.tar.gz.sha256",
+      "browser_download_url": "https://github.com/johnkerl/miller/releases/download/v6.24.0/miller-6.24.0.tar.gz.sha256",
       "content_type": "application/octet-stream",
-      "created_at": "2026-11-28T19:46:12Z",
-      "digest": "sha256:8f5028e3409a8071a466ac81d31edb5be10d480b2c4f345b3dc13fbec69fa8e5",
-      "id": 805785218,
+      "created_at": "2026-12-06T02:08:34Z",
+      "digest": "sha256:a85c1c48f55f789292149459cb4f9b68e923dcfd304bd5a0ce7d814ab9eaad4c",
+      "id": 839102533,
       "label": "",
-      "name": "miller-6.23.1.tar.gz.sha256",
-      "node_id": "RA_kwDOAhYdrs4wB06C",
+      "name": "miller-6.24.0.tar.gz.sha256",
+      "node_id": "RA_kwDOAhYdrs4yA7BF",
       "size": 87,
       "state": "uploaded",
-      "updated_at": "2026-11-28T19:46:13Z",
+      "updated_at": "2026-12-06T02:08:34Z",
       "uploader": {
         "avatar_url": "https://avatars.githubusercontent.com/u/2008794?v=4",
         "events_url": "https://api.github.com/users/johnkerl/events{/privacy}",
@@ -1328,10 +1328,10 @@
         "url": "https://api.github.com/users/johnkerl",
         "user_view_type": "public"
       },
-      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/805785218"
+      "url": "https://api.github.com/repos/johnkerl/miller/releases/assets/839102533"
     }
   ],
-  "assets_url": "https://api.github.com/repos/johnkerl/miller/releases/461806199/assets",
+  "assets_url": "https://api.github.com/repos/johnkerl/miller/releases/470821564/assets",
   "author": {
     "avatar_url": "https://avatars.githubusercontent.com/u/2008794?v=4",
     "events_url": "https://api.github.com/users/johnkerl/events{/privacy}",
@@ -1353,21 +1353,21 @@
     "url": "https://api.github.com/users/johnkerl",
     "user_view_type": "public"
   },
-  "body": "6.23.1 is mainly a security release that also picks up a few user-facing fixes and features.\r\n\r\n## Security\r\n\r\nFixes shell command injection via input filenames with `--prepipe`, `--prepipex`, and the `.mlrrc` `--prepipe-*` options.  See [https://github.com/johnkerl/miller/security/advisories/GHSA-w87w-7j8j-xrrg](https://github.com/johnkerl/miller/security/advisories/GHSA-w87w-7j8j-xrrg). Thanks to @kta1kri for the report. Users of `--prepipe` or `--prepipex` should upgrade.\r\n\r\n## Other changes\r\n\r\n- YAML input keeps the document's key order: https://github.com/johnkerl/miller/pull/2329\r\n- unsparsify --from-header fills short, ragged rows using the input header's fields: https://github.com/johnkerl/miller/pull/2308\r\n- strptime robustness: guards against short input, and checks trailing literals after %e: https://github.com/johnkerl/miller/pull/2330\r\n- Docs: clarifies that datetime names are English-only and that some formats are fixed: https://github.com/johnkerl/miller/pull/2333, plus a typo fix in https://github.com/johnkerl/miller/pull/2315\r\n\r\nProject and infrastructure\r\n- SECURITY.md with private vulnerability reporting instructions: https://github.com/johnkerl/miller/pull/2331\r\n- The regression harness now actually runs the non-windows cases: https://github.com/johnkerl/miller/pull/2332\r\n- Releaser script robustness: https://github.com/johnkerl/miller/pull/2323\r\n- Dependabot bumps:\r\n  - klauspost/compress 1.20.5: https://github.com/johnkerl/miller/pull/2326\r\n  - codeql-action: https://github.com/johnkerl/miller/pull/2325\r\n  - yaml/v3 3.0.6: https://github.com/johnkerl/miller/pull/2324\r\n\r\n## New Contributors\r\n\r\n* @SamuelLarkin made their first contribution in https://github.com/johnkerl/miller/pull/2315\r\n* @minilan677-netizen made their first contribution in https://github.com/johnkerl/miller/pull/2329\r\n* @aloneangel45 made their first contribution in https://github.com/johnkerl/miller/pull/2330\r\n* @Assertive-xxh made their first contribution in https://github.com/johnkerl/miller/pull/2308\r\n\r\n## Full Changelog\r\n\r\nhttps://github.com/johnkerl/miller/compare/v6.23.0...v6.23.1\r\n",
-  "created_at": "2026-11-28T19:29:41Z",
+  "body": "## Summary\r\n\r\nThis release mostly adds features to verbs and fixes edge cases in parsing and output. Eight people made their first contribution.\r\n\r\n### Behavior change: terminal output\r\n\r\nWhen Miller writes to a terminal, it now caret-escapes ESC, BEL and other C0 control characters in field names and values, the same way `cat -v` does. For example, ESC is shown as `^[`. This stops untrusted data from controlling your terminal, such as writing to the clipboard, changing the window title or clearing the screen. Output to a pipe or a file is unchanged. To get the old behavior, use `--pass-terminal-escapes`. See https://github.com/johnkerl/miller/pull/2268 (@vulragrag-star).\r\n\r\n### New features\r\n\r\n- **Verbs:**\r\n  - `unsparsify` can trim and fill rows to match the input header: https://github.com/johnkerl/miller/pull/2354 (@Boulea7)\r\n  - `cat` can number records at a chosen interval: https://github.com/johnkerl/miller/pull/2351 (@Boulea7)\r\n  - Fields whose names match a regex can be imploded into a single value: https://github.com/johnkerl/miller/pull/2355 (@Boulea7)\r\n  - `join` accepts a different prefix for each right input file: https://github.com/johnkerl/miller/pull/2352 (@Boulea7)\r\n- **Formats:** Repeated recutils fields can be read as arrays on request: https://github.com/johnkerl/miller/pull/2350 (@Boulea7)\r\n- **strptime:** Space-padded hours now parse with `%k`/`%l` (https://github.com/johnkerl/miller/pull/2344, @Boulea7). Full month and weekday names parse without assuming a fixed width (https://github.com/johnkerl/miller/pull/2372, @anlonely).\r\n- **Shell completion:** Verb flags with fixed sets of values now complete those values: https://github.com/johnkerl/miller/pull/2273 (@dannyward630)\r\n\r\n### Bug fixes\r\n\r\n- **Empty values are now skipped** by `top` (https://github.com/johnkerl/miller/pull/2347), `fraction` (https://github.com/johnkerl/miller/pull/2362) and `histogram` (https://github.com/johnkerl/miller/pull/2370), all by @emirmrkaljevic.\r\n- **Numbers:**\r\n  - Decimal integers too large for int64 are inferred as float: https://github.com/johnkerl/miller/pull/2366 (@amalsaidov)\r\n  - `MinInt64` divided by -1 overflows to float in `/` and `//`: https://github.com/johnkerl/miller/pull/2343 (@mokshupadhyay)\r\n  - The `sec2gmt` verb keeps integer `--millis`/`--micros`/`--nanos` inputs exact: https://github.com/johnkerl/miller/pull/2373 (@amalsaidov)\r\n- **strptime:** A dangling trailing `%` is rejected: https://github.com/johnkerl/miller/pull/2338 (@imharjot)\r\n- **`sort-within-records`:** No longer takes `then` as the argument to `-r`: https://github.com/johnkerl/miller/pull/2340 (@emirmrkaljevic)\r\n- **Input:**\r\n  - Deduplicated headers are kept on ragged CSV rows: https://github.com/johnkerl/miller/pull/2277 (@dannyward630)\r\n  - `\\|` and `\\│` are unescaped in Markdown and box input: https://github.com/johnkerl/miller/pull/2357 (@minilan677-netizen)\r\n- **Output:**\r\n  - Bytes that terminals act on are caret-escaped in field values written to a TTY: https://github.com/johnkerl/miller/pull/2268 (@vulragrag-star)\r\n  - Non-UTF-8 bytes pass through TSV output unchanged: https://github.com/johnkerl/miller/pull/2360 (@mokshupadhyay)\r\n\r\n### Performance and streaming\r\n\r\n- CSV and TSV readers stop reading once downstream processing is cancelled (for example by `head`): https://github.com/johnkerl/miller/pull/2335 (@kelpforge)\r\n- The CSV/TSV scanner reads at most one batch ahead: https://github.com/johnkerl/miller/pull/2345 (@Boulea7)\r\n\r\n### Docs\r\n\r\n- openSUSE/SUSE install and build instructions: https://github.com/johnkerl/miller/pull/2353 (@Avinesh)\r\n- `README.md` now leads with copy-pasteable one-liners: https://github.com/johnkerl/miller/pull/2367 (@johnkerl)\r\n- `llms.txt` for the docs site: https://github.com/johnkerl/miller/pull/2368 (@johnkerl)\r\n- A plan for Answer Engine Optimization: https://github.com/johnkerl/miller/pull/2365 (@johnkerl)\r\n\r\n### Build, CI and dependencies\r\n\r\n- `release.sh` uploads the tarball's sha256: https://github.com/johnkerl/miller/pull/2337 (@johnkerl)\r\n- The empty-string-argument `cat` test is skipped on Windows: https://github.com/johnkerl/miller/pull/2359 (@johnkerl)\r\n- A lint fix: https://github.com/johnkerl/miller/pull/2364 (@johnkerl)\r\n- `make dev` refresh: https://github.com/johnkerl/miller/pull/2375 (@johnkerl)\r\n- Dependabot updates for codeql-action (https://github.com/johnkerl/miller/pull/2341) and the MCP go-sdk 1.9.0 (https://github.com/johnkerl/miller/pull/2348)\r\n\r\n### New contributors\r\n\r\nThanks and welcome to @imharjot, @emirmrkaljevic, @Avinesh, @mokshupadhyay, @dannyward630, @vulragrag-star, @amalsaidov, and @anlonely.\r\n\r\n**Full Changelog**: https://github.com/johnkerl/miller/compare/v6.23.1...v6.24.0",
+  "created_at": "2026-12-06T02:05:45Z",
   "draft": false,
-  "html_url": "https://github.com/johnkerl/miller/releases/tag/v6.23.1",
-  "id": 461806199,
+  "html_url": "https://github.com/johnkerl/miller/releases/tag/v6.24.0",
+  "id": 470821564,
   "immutable": false,
-  "name": "Miller 6.23.1: security patch; bugfixes",
-  "node_id": "RE_kwDOAhYdrs4bhpp3",
+  "name": "Miller 6.24.0: Security updates; misc. features and bugfixes",
+  "node_id": "RE_kwDOAhYdrs4cECq8",
   "prerelease": false,
-  "published_at": "2026-11-28T19:40:16Z",
-  "tag_name": "v6.23.1",
-  "tarball_url": "https://api.github.com/repos/johnkerl/miller/tarball/v6.23.1",
+  "published_at": "2026-12-06T02:23:51Z",
+  "tag_name": "v6.24.0",
+  "tarball_url": "https://api.github.com/repos/johnkerl/miller/tarball/v6.24.0",
   "target_commitish": "main",
-  "updated_at": "2026-11-28T21:06:05Z",
-  "upload_url": "https://uploads.github.com/repos/johnkerl/miller/releases/461806199/assets{?name,label}",
-  "url": "https://api.github.com/repos/johnkerl/miller/releases/461806199",
-  "zipball_url": "https://api.github.com/repos/johnkerl/miller/zipball/v6.23.1"
+  "updated_at": "2026-12-06T02:42:19Z",
+  "upload_url": "https://uploads.github.com/repos/johnkerl/miller/releases/470821564/assets{?name,label}",
+  "url": "https://api.github.com/repos/johnkerl/miller/releases/470821564",
+  "zipball_url": "https://api.github.com/repos/johnkerl/miller/zipball/v6.24.0"
 }
