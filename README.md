@@ -30,7 +30,7 @@ Binaries with bundled third-party notice requirements also have adjacent
 <!-- BINARIES:START -->
 ## 📦 Available Binaries
 
-> **Last updated:** 2026-12-09 12:27 UTC
+> **Last updated:** 2026-12-09 14:17 UTC
 >
 > **Total size:** x86\_64 → 1.0 GiB · x86\_64-upx → 341.5 MiB
 
