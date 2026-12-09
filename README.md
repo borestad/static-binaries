@@ -30,9 +30,9 @@ Binaries with bundled third-party notice requirements also have adjacent
 <!-- BINARIES:START -->
 ## 📦 Available Binaries
 
-> **Last updated:** 2026-12-09 12:26 UTC
+> **Last updated:** 2026-12-09 12:27 UTC
 >
-> **Total size:** x86\_64 → 1.0 GiB · x86\_64-upx → 341.4 MiB
+> **Total size:** x86\_64 → 1.0 GiB · x86\_64-upx → 341.5 MiB
 
 | Binary (plain) | Binary (UPX compressed) |
 |---|---|
@@ -124,7 +124,7 @@ Binaries with bundled third-party notice requirements also have adjacent
 | [supervisord](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/supervisord)<br/><sub>`263aaa05effd` · 10.2 MiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/supervisord.LICENSE.txt)</sub> | [supervisord](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64-upx/supervisord)<br/><sub>`7a53980a6585` · 3.5 MiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64-upx/supervisord.LICENSE.txt)</sub> |
 | [task](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/task)<br/><sub>`b88f0adb3c80` · 54.5 MiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/task.LICENSE.txt)</sub> | [task](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64-upx/task)<br/><sub>`2e82d0564232` · 14.9 MiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64-upx/task.LICENSE.txt)</sub> |
 | [tokei](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/tokei)<br/><sub>`9a52adff77cb` · 4.0 MiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/tokei.LICENSE.txt)</sub> | [tokei](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64-upx/tokei)<br/><sub>`bf8f313a51e6` · 1.3 MiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64-upx/tokei.LICENSE.txt)</sub> |
-| [trurl](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/trurl)<br/><sub>`a1b8367e4eee` · 9.8 MiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/trurl.LICENSE.txt)</sub> | [trurl](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64-upx/trurl)<br/><sub>`773e989d113d` · 3.5 MiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64-upx/trurl.LICENSE.txt)</sub> |
+| [trurl](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/trurl)<br/><sub>`25164349e4dc` · 10.0 MiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/trurl.LICENSE.txt)</sub> | [trurl](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64-upx/trurl)<br/><sub>`9af6c79c1dfa` · 3.5 MiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64-upx/trurl.LICENSE.txt)</sub> |
 | [unison](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/unison)<br/><sub>`18d39bd78c62` · 2.9 MiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/unison.LICENSE.txt)</sub> | [unison](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64-upx/unison)<br/><sub>`a37e12111716` · 971.5 KiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64-upx/unison.LICENSE.txt)</sub> |
 | [upx](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/upx)<br/><sub>`3bb0166ac143` · 635.3 KiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/upx.LICENSE.txt)</sub> | — |
 | [vegeta](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/vegeta)<br/><sub>`f318708b30cf` · 10.4 MiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64/vegeta.LICENSE.txt)</sub> | [vegeta](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64-upx/vegeta)<br/><sub>`03c105ef3d85` · 3.5 MiB · [LICENSE](https://raw.githubusercontent.com/borestad/static-binaries/main/x86_64-upx/vegeta.LICENSE.txt)</sub> |
